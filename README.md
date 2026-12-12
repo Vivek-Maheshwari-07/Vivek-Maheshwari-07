@@ -3,19 +3,20 @@ HOW TO USE
 1. On GitHub create a NEW public repo named exactly:  Vivek-Maheshwari-07
    (same as your username). Tick "Add a README".
 2. Replace its README.md with everything BELOW this comment.
+3. In the same repo click Add file > Upload files and upload banner.svg
+   (it must sit next to README.md, same folder).
 -->
 
-<h1 align="center">Vivek Maheshwari</h1>
-
 <p align="center">
-  3rd-year Computer Science student at CSPIT, CHARUSAT<br/>
-  I build AI systems that have to be right: cited answers, checked evidence, and honest "I don't know" responses.
+  <img src="./banner.svg" alt="Vivek Maheshwari: AI, RAG and full-stack. Answers you can check. Evidence you can cite." width="100%" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vivek-maheshwari-6373503b4/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:vivekmaheshwari115@gmail.com">Email</a>
 </p>
+
+3rd-year Computer Science student at CSPIT, CHARUSAT. I build AI systems that have to be right: cited answers, checked evidence, and honest "I don't know" responses.
 
 ---
 
