@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="292" viewBox="0 0 300 292">
+<defs><style>
+.t{font-family:Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif}.m{font-family:Consolas, SFMono-Regular, Menlo, monospace}
+@keyframes fade{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes rise{0%{transform:translateY(8px);opacity:0}20%,80%{transform:translateY(0);opacity:1}100%{opacity:0}}
+@keyframes sweep{0%{transform:translateY(0)}50%{transform:translateY(var(--d,120px))}100%{transform:translateY(0)}}
+@keyframes grow{0%{transform:scaleX(0)}60%,100%{transform:scaleX(1)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes dash{to{stroke-dashoffset:0}}
+.pulse{animation:fade 2.6s ease-in-out infinite}
+.blink{animation:blink 1s steps(1) infinite}
+</style><clipPath id="c"><rect width="300" height="292" rx="22"/></clipPath>
+<clipPath id="ci"><rect width="300" height="150"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect width="300" height="292" fill="#161b22"/>
+<g clip-path="url(#ci)"><rect width="300" height="150" fill="#2a2147"/><rect width="300" height="150" fill="#2a2147"/><rect x="50" y="90" width="22" height="40" rx="4" fill="#c4b5fd" fill-opacity=".8" style="transform-origin:0 130px;transform-box:view-box;animation:fade 3s ease-in-out infinite;animation-delay:0.0s"/><rect x="84" y="60" width="22" height="70" rx="4" fill="#a78bfa" fill-opacity=".8" style="transform-origin:0 130px;transform-box:view-box;animation:fade 3s ease-in-out infinite;animation-delay:0.3s"/><rect x="118" y="75" width="22" height="55" rx="4" fill="#c4b5fd" fill-opacity=".8" style="transform-origin:0 130px;transform-box:view-box;animation:fade 3s ease-in-out infinite;animation-delay:0.6s"/><rect x="152" y="35" width="22" height="95" rx="4" fill="#a78bfa" fill-opacity=".8" style="transform-origin:0 130px;transform-box:view-box;animation:fade 3s ease-in-out infinite;animation-delay:0.8999999999999999s"/><rect x="186" y="50" width="22" height="80" rx="4" fill="#c4b5fd" fill-opacity=".8" style="transform-origin:0 130px;transform-box:view-box;animation:fade 3s ease-in-out infinite;animation-delay:1.2s"/><rect x="220" y="20" width="22" height="110" rx="4" fill="#a78bfa" fill-opacity=".8" style="transform-origin:0 130px;transform-box:view-box;animation:fade 3s ease-in-out infinite;animation-delay:1.5s"/><line x1="40" y1="130" x2="260" y2="130" stroke="#c4b5fd" stroke-opacity=".5"/></g>
+<rect x="232" y="14" width="54" height="26" rx="13" fill="#e60023"/><text class="t" x="259" y="31.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">Save</text>
+<text class="t" x="18" y="176" font-size="17" font-weight="600" fill="#e6e1f5">Hari Krupa ERP</text><text class="t" x="18" y="202" font-size="12.5" fill="#8b949e">Inventory, orders, GST invoices and</text><text class="t" x="18" y="220" font-size="12.5" fill="#8b949e">payroll for an engineering business,</text><text class="t" x="18" y="238" font-size="12.5" fill="#8b949e">with role-based access.</text><rect x="18" y="250" width="54.0" height="22" rx="11" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".45"/><text class="m" x="45.0" y="265" font-size="11" fill="#a78bfa" text-anchor="middle">React</text><rect x="78.0" y="250" width="46.8" height="22" rx="11" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".45"/><text class="m" x="101.4" y="265" font-size="11" fill="#f472b6" text-anchor="middle">Node</text><rect x="130.8" y="250" width="68.4" height="22" rx="11" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".45"/><text class="m" x="165.0" y="265" font-size="11" fill="#a78bfa" text-anchor="middle">Express</text><rect x="205.20000000000002" y="250" width="54.0" height="22" rx="11" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".45"/><text class="m" x="232.20000000000002" y="265" font-size="11" fill="#f472b6" text-anchor="middle">MySQL</text>
+</g>
+<rect x=".5" y=".5" width="299" height="291" rx="21.5" fill="none" stroke="#a78bfa" stroke-opacity=".18"/>
+</svg>

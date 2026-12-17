@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="162" viewBox="0 0 300 162">
+<defs><style>
+.t{font-family:Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif}.m{font-family:Consolas, SFMono-Regular, Menlo, monospace}
+@keyframes fade{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes rise{0%{transform:translateY(8px);opacity:0}20%,80%{transform:translateY(0);opacity:1}100%{opacity:0}}
+@keyframes sweep{0%{transform:translateY(0)}50%{transform:translateY(var(--d,120px))}100%{transform:translateY(0)}}
+@keyframes grow{0%{transform:scaleX(0)}60%,100%{transform:scaleX(1)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes dash{to{stroke-dashoffset:0}}
+.pulse{animation:fade 2.6s ease-in-out infinite}
+.blink{animation:blink 1s steps(1) infinite}
+</style><clipPath id="c"><rect width="300" height="162" rx="22"/></clipPath>
+<clipPath id="ci"><rect width="300" height="90"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect width="300" height="162" fill="#161b22"/>
+<g clip-path="url(#ci)"><rect width="300" height="90" fill="#1a2440"/><rect width="300" height="90" fill="#1a2440"/>
+<rect x="24" y="24" width="42" height="42" rx="8" fill="#a78bfa"/>
+<text class="t" x="45" y="54" font-size="22" font-weight="700" fill="#1e1640" text-anchor="middle">in</text>
+<text class="t" x="80" y="51" font-size="15" fill="#e6e1f5">Connect on LinkedIn</text></g>
+
+<text class="t" x="18" y="116" font-size="17" font-weight="600" fill="#e6e1f5">LinkedIn</text><text class="t" x="18" y="142" font-size="12.5" fill="#8b949e">Say hi, I reply.</text>
+</g>
+<rect x=".5" y=".5" width="299" height="161" rx="21.5" fill="none" stroke="#a78bfa" stroke-opacity=".18"/>
+</svg>
