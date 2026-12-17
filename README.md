@@ -80,9 +80,6 @@
   <img src="./profile-3d-contrib/lofi-night.svg" alt="3D contribution calendar" width="100%"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Vivek-Maheshwari-07&bg_color=0d1117&color=c9d1d9&line=a78bfa&point=f472b6&area=true&area_color=a78bfa&hide_border=true&title_color=a78bfa" alt="activity graph" width="100%"/>
-</p>
 
 <br/>
 
