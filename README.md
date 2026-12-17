@@ -1,20 +1,14 @@
 <!-- Lo-fi Night × Dark Aesthetic board · pins live in assets/pins/ -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=a+board+of+things+I+build+after+dark;RAG+%C2%B7+Applied+ML+%C2%B7+Full-stack;answers+you+can+check.+evidence+you+can+cite." alt="a board of things I build after dark"/>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Vivek-Maheshwari-07&label=profile%20views&color=a78bfa&style=flat-square" alt="profile views"/>
-  <img src="https://img.shields.io/github/followers/Vivek-Maheshwari-07?label=followers&style=flat-square&color=f472b6&labelColor=1e1640" alt="followers"/>
-  <img src="https://img.shields.io/badge/Gujarat,%20India-c4b5fd?style=flat-square&labelColor=1e1640" alt="Gujarat, India"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3b2f63,100:a78bfa&height=200&section=header&text=Vivek%20Maheshwari&fontColor=f5f3ff&fontSize=60&fontAlignY=42&animation=fadeIn" alt="Vivek Maheshwari" width="100%"/>
 </p>
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-<img src="./assets/pins/01-hero.svg" width="100%" alt="Vivek Maheshwari: 3rd-year CSE at CSPIT, CHARUSAT. RAG, applied ML, full-stack."/>
+<img src="./assets/pins/01-hero.svg" width="100%" alt="About me: 3rd-year CSE at CSPIT, CHARUSAT. RAG, applied ML, full-stack."/>
 
 <img src="./assets/pins/08-tools.svg" width="100%" alt="Tools: Python, C++, Java, TypeScript, Dart, SQL, React, FastAPI, Node, Flutter, ChromaDB, Ollama, scikit-learn, Docker, MySQL, MongoDB"/>
 
@@ -55,14 +49,6 @@
 <p align="center">
   <img src="./profile-3d-contrib/lofi-night.svg" width="100%" alt="3D contribution city"/>
 </p>
-
-<p align="center"><sub>
-  more on the board:
-  <a href="https://github.com/Vivek-Maheshwari-07/Gayatri_Handicraft">Gayatri Handicraft</a> ·
-  <a href="https://github.com/Vivek-Maheshwari-07/Demon_Slayer-VIvek">EPISTEME</a> ·
-  <a href="https://github.com/Vivek-Maheshwari-07/odoo-hackathon-2026">AssetFlow</a> ·
-  <a href="https://github.com/Vivek-Maheshwari-07/SatQuery-AI-Research_SIH_2026">SatQuery AI</a>
-</sub></p>
 
 <p align="center">
   <img src="./dist/snake-lofi.svg" width="100%" alt="snake eating contributions"/>
