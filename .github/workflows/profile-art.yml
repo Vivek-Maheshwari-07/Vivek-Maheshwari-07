@@ -1,0 +1,42 @@
+# 🌙 Regenerates the 3D contribution city + lo-fi snake every day
+name: Lo-fi profile art
+
+on:
+  schedule:
+    - cron: "30 18 * * *"   # daily, 00:00 IST
+  workflow_dispatch:         # run it by hand from the Actions tab
+  push:
+    branches: [main]
+    paths: [".github/workflows/profile-art.yml", "conf/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      # 🏙️ 3D contribution city -> profile-3d-contrib/lofi-night.svg
+      - uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: conf/github-profile-3d-contrib.json
+
+      # 🐍 Snake in lo-fi colours -> dist/snake-lofi.svg
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-lofi.svg?color_snake=#f472b6&color_dots=#161b22,#3b2f63,#6d4fc2,#a78bfa,#c4b5fd
+
+      - name: Commit & push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add profile-3d-contrib dist
+          if git commit -m "🌙 refresh profile art"; then
+            git push
+          fi

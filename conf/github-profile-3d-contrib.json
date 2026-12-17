@@ -1,0 +1,27 @@
+[
+  {
+    "type": "normal",
+    "fileName": "lofi-night.svg",
+    "backgroundColor": "#0d1117",
+    "foregroundColor": "#c9d1d9",
+    "strongColor": "#f472b6",
+    "weakColor": "#8b949e",
+    "radarColor": "#a78bfa",
+    "growingAnimation": true,
+    "contribColors": ["#161b22", "#3b2f63", "#6d4fc2", "#a78bfa", "#f472b6"]
+  },
+  {
+    "type": "rainbow",
+    "fileName": "lofi-rainbow.svg",
+    "backgroundColor": "#0d1117",
+    "foregroundColor": "#c9d1d9",
+    "strongColor": "#f472b6",
+    "weakColor": "#8b949e",
+    "radarColor": "#a78bfa",
+    "growingAnimation": true,
+    "saturation": "55%",
+    "contribLightness": ["20%", "30%", "40%", "50%", "60%"],
+    "duration": "10s",
+    "hueRatio": -7
+  }
+]
