@@ -20,7 +20,7 @@
 
 <a href="https://github.com/Vivek-Maheshwari-07/intervue-ai"><img src="./assets/pins/05-intervue.svg" width="100%" alt="Intervue AI"/></a>
 
-<img src="https://github-readme-stats.vercel.app/api?username=Vivek-Maheshwari-07&show_icons=true&hide_border=true&border_radius=22&bg_color=161b22&title_color=a78bfa&icon_color=f472b6&text_color=c9d1d9&ring_color=a78bfa&hide_rank=true&count_private=true&include_all_commits=true&card_width=300" width="100%" alt="GitHub stats"/>
+<img src="https://streak-stats.demolab.com?user=Vivek-Maheshwari-07&hide_border=true&border_radius=22&background=161b22&ring=a78bfa&fire=f472b6&currStreakNum=f472b6&currStreakLabel=a78bfa&sideNums=c4b5fd&sideLabels=c9d1d9&dates=8b949e&stroke=30363d" width="100%" alt="contribution streak"/>
 
 <a href="https://www.linkedin.com/in/vivek-maheshwari-6373503b4/"><img src="./assets/pins/11-linkedin.svg" width="100%" alt="LinkedIn"/></a>
 
@@ -28,8 +28,6 @@
 <td width="33%" valign="top">
 
 <a href="https://github.com/Vivek-Maheshwari-07/GovResolve-AI"><img src="./assets/pins/02-govresolve.svg" width="100%" alt="GovResolve-AI, SFIC 2026 Grand Finale Finalist"/></a>
-
-<img src="https://streak-stats.demolab.com?user=Vivek-Maheshwari-07&hide_border=true&border_radius=22&background=161b22&ring=a78bfa&fire=f472b6&currStreakNum=f472b6&currStreakLabel=a78bfa&sideNums=c4b5fd&sideLabels=c9d1d9&dates=8b949e&stroke=30363d" width="100%" alt="contribution streak"/>
 
 <img src="./assets/pins/09-hackathons.svg" width="100%" alt="Hackathons: SFIC 2026 Grand Finale Finalist, Odoo Hackathon 2026 Finalist, IBM Bobathon 2026 Team lead, Smart India Hackathon 2026"/>
 
