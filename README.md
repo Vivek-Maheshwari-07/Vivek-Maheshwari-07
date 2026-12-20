@@ -51,5 +51,5 @@
 </p>
 
 <p align="center">
-  <img src="./dist/snake-lofi.svg" width="100%" alt="snake eating contributions"/>
+  <img src="./dist/snake-lofi.svg" width="100%" alt="snake Eating contributions"/>
 </p>
