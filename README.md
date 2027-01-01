@@ -19,16 +19,15 @@ I'm a third-year computer science student at CSPIT, CHARUSAT, working on retriev
 
 ### Hackathons
 
-| Event | Result | Built |
-| :-- | :-- | :-- |
-| SFIC 2026 | Grand Finale finalist | [GovResolve-AI](https://github.com/Vivek-Maheshwari-07/GovResolve-AI) |
-| Odoo Hackathon 2026 | Finalist | [AssetFlow](https://github.com/Vivek-Maheshwari-07/odoo-hackathon-2026), asset tracking and booking |
-| IBM Bobathon 2026 | Team lead | [PharmSignals](https://github.com/Vivek-Maheshwari-07/bob-ai-hackathon--DemonSlayer) |
-| Smart India Hackathon 2026 | Entry | [Sovereign AI Workbench](https://github.com/Vivek-Maheshwari-07/SIH_2026_sovereign-workbench), [SatQuery AI](https://github.com/Vivek-Maheshwari-07/SatQuery-AI-Research_SIH_2026) |
+<p align="center">
+<a href="https://github.com/Vivek-Maheshwari-07/GovResolve-AI"><img src="./assets/night/ticket-sfic.svg" width="200" alt="SFIC 2026, Seva First Innovation Challenge: Grand Finale finalist with GovResolve-AI"></a>
+<a href="https://github.com/Vivek-Maheshwari-07/odoo-hackathon-2026"><img src="./assets/night/ticket-odoo.svg" width="200" alt="Odoo Hackathon 2026: finalist with AssetFlow, asset tracking and booking"></a>
+<a href="https://github.com/Vivek-Maheshwari-07/bob-ai-hackathon--DemonSlayer"><img src="./assets/night/ticket-ibm.svg" width="200" alt="IBM Bobathon 2026: team lead on PharmSignals"></a>
+<a href="https://github.com/Vivek-Maheshwari-07/SatQuery-AI-Research_SIH_2026"><img src="./assets/night/ticket-sih.svg" width="200" alt="Smart India Hackathon 2026: built Sovereign AI Workbench and SatQuery AI"></a>
+</p>
 
-### Tools
+<p align="center"><img src="./assets/night/shelf.svg" width="600" alt="Tools on the shelf. Languages: Python, C++, Java, TypeScript, Dart, SQL. AI and ML: ChromaDB, Ollama, scikit-learn. Apps: React, FastAPI, Node, Flutter. Data and infra: MySQL, MongoDB, Docker."></p>
 
-**Languages** &nbsp; Python, C++, Java, TypeScript, Dart, SQL<br>
-**AI and ML** &nbsp; ChromaDB, Ollama, scikit-learn<br>
-**Apps** &nbsp; React, FastAPI, Node, Flutter<br>
-**Data and infra** &nbsp; MySQL, MongoDB, Docker
+<img src="./assets/night/dawn.svg" width="100%" alt="Dawn over the same city, its lights going out one by one while the cat sleeps. Shipped by morning. Open to AI/ML and full-stack internships.">
+
+<p align="center"><a href="https://www.linkedin.com/in/vivek-maheshwari-6373503b4/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:vivekmaheshwari115@gmail.com">Email</a></p>
